@@ -1,0 +1,17 @@
+{
+  "cmake.configureSettings": {
+    "CMAKE_TOOLCHAIN_FILE": "${workspaceFolder}/cmake/cross.cmake",
+    "CMAKE_TOOLS_FOLDER": "${command:renesas.utilities.folder}/tools"
+  },
+  "cmake.sourceDirectory": "${workspaceFolder}",
+  "cmake.preferredGenerators": [
+    "Ninja",
+    "MinGW Makefiles",
+    "Unix Makefiles"
+  ],
+  "cmake.configureOnOpen": true,
+  "C_Cpp.intelliSenseEngineFallback": "enabled",
+  "files.associations": {
+    "r_cg_userdefine.h": "c"
+  }
+}

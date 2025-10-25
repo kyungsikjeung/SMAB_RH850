@@ -1,0 +1,98 @@
+[
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\application\\app_main.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\app_main.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\app_main.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\application\\app_main.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\application\\app_scheduler.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\app_scheduler.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\app_scheduler.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\application\\app_scheduler.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\application\\app_tasks.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\app_tasks.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\app_tasks.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\application\\app_tasks.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -oCMakeFiles\\vscodetest.dir\\src\\boot.asm.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\boot.asm",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\boot.asm",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\boot.asm.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -oCMakeFiles\\vscodetest.dir\\src\\cstart.asm.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\cstart.asm",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\cstart.asm",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\cstart.asm.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\rte\\rte_scheduler.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\rte_scheduler.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\rte_scheduler.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\rte\\rte_scheduler.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\Schedular\\Schedular.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular\\Schedular.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular\\Schedular.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\Schedular\\Schedular.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\Schedular\\Schedular_user.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular\\Schedular_user.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular\\Schedular_user.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\Schedular\\Schedular_user.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_cgc.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_cgc.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_cgc.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_cgc.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_cgc_user.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_cgc_user.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_cgc_user.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_cgc_user.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_intvector.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_intvector.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_intvector.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_intvector.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_main.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_main.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_main.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_main.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_systeminit.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_systeminit.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_cg_systeminit.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_cg_systeminit.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_smc_interrupt.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_smc_interrupt.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_smc_interrupt.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_smc_interrupt.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_smc_intprg.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_smc_intprg.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general\\r_smc_intprg.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\general\\r_smc_intprg.c.obj"
+},
+{
+  "directory": "C:/Users/TOVIS/Desktop/RH850/workspace/vscodetest/build",
+  "command": "C:/Program Files (x86)/Renesas/RH/2_7_0/bin/ccrh.exe   -c -Xcpu=g3kh -g -gdb_compatible -Xcharacter_set=utf8 -I\"C:\\Program Files (x86)\\Renesas\\RH\\2_7_0\\bin\\..\\inc\" -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\general -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\Schedular -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\rte\\include -IC:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\application\\include -lang=c -oCMakeFiles\\vscodetest.dir\\src\\smc_gen\\r_pincfg\\Pin.c.obj C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg\\Pin.c",
+  "file": "C:\\Users\\TOVIS\\Desktop\\RH850\\workspace\\vscodetest\\src\\smc_gen\\r_pincfg\\Pin.c",
+  "output": "CMakeFiles\\vscodetest.dir\\src\\smc_gen\\r_pincfg\\Pin.c.obj"
+}
+]

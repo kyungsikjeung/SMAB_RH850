@@ -1,0 +1,58 @@
+Renesas Optimizing Linker (W3.07.00 )             25-Oct-2025 09:49:26
+
+*** Options ***
+
+-form=absolute
+-output=vscodetest.abs
+-list
+-nooptimize
+-start=RESET,EIINTTBL/0,EIINTTBL.const/02000,.const,.INIT_DSEC.const,.INIT_BSEC.const,.text,.data/08000,.data.R,.bss,.stack.bss/0FEDE8000
+-rom=.data=.data.R
+-nologo
+-nomessage
+-library=C:/Program Files (x86)/Renesas/RH/2_7_0/bin/../lib/v850e3v5/rhs8n.lib
+-library=C:/Program Files (x86)/Renesas/RH/2_7_0/bin/../lib/v850e3v5/libmalloc.lib
+CMakeFiles\vscodetest.dir\src\application\app_main.c.obj
+CMakeFiles\vscodetest.dir\src\application\app_scheduler.c.obj
+CMakeFiles\vscodetest.dir\src\application\app_tasks.c.obj
+CMakeFiles\vscodetest.dir\src\boot.asm.obj
+CMakeFiles\vscodetest.dir\src\cstart.asm.obj
+CMakeFiles\vscodetest.dir\src\rte\rte_scheduler.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\Schedular\Schedular.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\Schedular\Schedular_user.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_cg_cgc.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_cg_cgc_user.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_cg_intvector.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_cg_main.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_cg_systeminit.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_smc_interrupt.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\general\r_smc_intprg.c.obj
+CMakeFiles\vscodetest.dir\src\smc_gen\r_pincfg\Pin.c.obj
+
+*** Error information ***
+
+*** Mapping List ***
+
+SECTION                            START      END         SIZE   ALIGN
+RESET
+                                  00000000  000001f7       1f8   200
+EIINTTBL
+                                  00000200  000009ff       800   200
+EIINTTBL.const
+                                  00002000  000025e3       5e4   4
+.const
+                                  00008000  00008000         0   4
+.INIT_DSEC.const
+                                  00008000  0000800b         c   4
+.INIT_BSEC.const
+                                  0000800c  00008013         8   4
+.text
+                                  00008014  0001794d      f93a   2
+.data
+                                  00017950  0001796b        1c   4
+.data.R
+                                  fede8000  fede801b        1c   4
+.bss
+                                  fede801c  fede80bf        a4   4
+.stack.bss
+                                  fede80c0  fede82bf       200   4
